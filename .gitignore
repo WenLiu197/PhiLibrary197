@@ -1,0 +1,6 @@
+# Retype generated site
+.retype/
+
+# OS
+.DS_Store
+Thumbs.db
