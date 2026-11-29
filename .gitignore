@@ -42,3 +42,5 @@ doc/.retype/
 要求.txt
 # 本地 APK 工作目录，目录及全部内容不入库
 PhiApk/
+# 本地自动化工具，不入库
+tools/
