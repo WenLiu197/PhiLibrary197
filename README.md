@@ -52,15 +52,15 @@ dotnet run --project samples/PhiLibrary197.Samples -- builtin
 
 | 文档 | 内容 |
 | --- | --- |
-| [安装与配置](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/01-安装与配置.md) | NuGet、代理、AES、AOT |
-| [本地存档](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/02-本地存档.md) | `playerPrefsV2.xml` 解密与成绩解析 |
-| [云存档](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/03-云存档.md) | 查询、下载、读取、回写 zip |
-| [登录认证](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/04-登录认证.md) | QRCode、回调、session token |
-| [数据模型](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/05-数据模型.md) | 全部公开模型和枚举 |
-| [定数表与 RKS](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/06-定数表与RKS.md) | 定数、B30、变体去重 |
-| [SongDatabase](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/07-SongDatabase.md) | 曲目查询与内置数据 |
-| [序列化与 AOT](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/08-序列化与AOT.md) | 源生成、发布 |
-| [API 参考](https://github.com/WenLiu197/PhiLibrary197/blob/master/doc/10-API参考.md) | 命名空间与类型速查 |
+| [安装与配置](https://github.com/WenLiu197/PhiLibrary197/blob/docs/01-安装与配置.md) | NuGet、代理、AES、AOT |
+| [本地存档](https://github.com/WenLiu197/PhiLibrary197/blob/docs/02-本地存档.md) | `playerPrefsV2.xml` 解密与成绩解析 |
+| [云存档](https://github.com/WenLiu197/PhiLibrary197/blob/docs/03-云存档.md) | 查询、下载、读取、回写 zip |
+| [登录认证](https://github.com/WenLiu197/PhiLibrary197/blob/docs/04-登录认证.md) | QRCode、回调、session token |
+| [数据模型](https://github.com/WenLiu197/PhiLibrary197/blob/docs/05-数据模型.md) | 全部公开模型和枚举 |
+| [定数表与 RKS](https://github.com/WenLiu197/PhiLibrary197/blob/docs/06-定数表与RKS.md) | 定数、B30、变体去重 |
+| [SongDatabase](https://github.com/WenLiu197/PhiLibrary197/blob/docs/07-SongDatabase.md) | 曲目查询与内置数据 |
+| [序列化与 AOT](https://github.com/WenLiu197/PhiLibrary197/blob/docs/08-序列化与AOT.md) | 源生成、发布 |
+| [API 参考](https://github.com/WenLiu197/PhiLibrary197/blob/docs/10-API参考.md) | 命名空间与类型速查 |
 
 ## 许可
 
