@@ -21,6 +21,13 @@ jobs:
         with:
           config_path: .
 
+      # Retype does not copy .tsv files as static assets; include the data
+      # directory explicitly before publishing .retype.
+      - name: Include data files
+        run: |
+          mkdir -p .retype/data
+          cp -r data/. .retype/data/
+
       - uses: retypeapp/action-github-pages@latest
         with:
           branch: gh-pages
