@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.04",
+  "generatedAt": "2026-12-04T11:22:10.639861Z",
+  "files": {
+    "info": {
+      "path": "2026.12.04/info.tsv",
+      "sha256": "93f20923e8e051451ed95282c03919490b36d7dea3d42fd0af8ab2ab6ee7974c"
+    },
+    "difficulty": {
+      "path": "2026.12.04/difficulty.tsv",
+      "sha256": "ca0ab2cd5568f16d7f5bc148c330d044937519c57bbcf66dd1b1ee2da1694d85"
+    },
+    "tips": {
+      "path": "2026.12.04/tips.tsv",
+      "sha256": "f6873d0b7143f194cfbcaba09d594bc88ee2178481004dc06176d081449eb439"
+    }
+  },
+  "source": {
+    "apk": "Phigros.apk",
+    "apkSize": 2483459032,
+    "apkSha256": "aacfc462fb3ba77d937571f2f72e3b5a549e08d25fbae3f593890bad7791b13b",
+    "assetEntry": "assets/bin/Data/level0"
+  }
+}
