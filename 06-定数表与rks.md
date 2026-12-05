@@ -183,7 +183,7 @@ var (phis, sorted, rks) = record.GetSortedListForRks(db.ToConstantMap(), db.ToNa
 
 ### 为什么要用内置 SongDatabase？
 
-`SongDatabase.LoadFromBuiltIn()` 同时提供 327 首曲目的定数和歌名，避免自己维护两份表。需要自定义数据时，仍可用 `LoadFromFile` 或 `ScoreHelper`。
+`SongDatabase.LoadFromBuiltIn()` 同时提供内置 327 首（默认会尝试远程更新，当前远程为 329 首）的定数和歌名，避免自己维护两份表。需要完全离线时传 `isUpdateOnline: false`；需要自定义数据时，仍可用 `LoadFromFile` 或 `ScoreHelper`。
 
 ### 为什么 RKS 和游戏里显示不一样？
 

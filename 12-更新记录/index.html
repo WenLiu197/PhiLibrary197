@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/PhiLibrary197">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849789159127">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849791463991">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.849789159127" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849791463991" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -150,6 +150,13 @@
                 <!-- Page content  -->
 <h1 id="更新记录">更新记录</h1>
 <p>本页记录面向用户的版本变化。完整的包发布说明和更早的上游版本记录见 <a href="https://github.com/WenLiu197/PhiLibrary197/blob/master/CHANGELOG.MD">CHANGELOG.MD</a>。</p>
+<h2 id="未发布">未发布</h2>
+<ul>
+<li><code translate="no" v-pre>SongDatabase.LoadFromBuiltIn(bool isUpdateOnline = true)</code>：默认从 GitHub Pages 检查并缓存最新曲目数据</li>
+<li>网络失败、校验失败或缓存不可写时自动回退到内置 327 首快照</li>
+<li>远程数据独立发布，不需要用户更新 NuGet</li>
+<li>完全离线可使用 <code translate="no" v-pre>LoadFromBuiltIn(isUpdateOnline: false)</code></li>
+</ul>
 <h2 id="100">1.0.0</h2>
 <blockquote>
 <p>2026-10-25</p>

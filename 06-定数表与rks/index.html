@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/PhiLibrary197">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849789159127">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849791463991">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.849789159127" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849791463991" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../resources/js/prism.js?v=4.6.0.849789159127" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../resources/js/prism.js?v=4.6.0.849791463991" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -312,7 +312,7 @@ var (phis, sorted, rks) = record.GetSortedListForRks(db.ToConstantMap(), db.ToNa
 <p>如果绕过这些方法直接访问 <code translate="no" v-pre>CompleteScore.ChartConstant</code> 或 <code translate="no" v-pre>Rks</code>，缺失时会抛 <code translate="no" v-pre>KeyNotFoundException</code>。</p>
 <h2 id="常见问题">常见问题</h2>
 <h3 id="为什么要用内置-songdatabase">为什么要用内置 SongDatabase？</h3>
-<p><code translate="no" v-pre>SongDatabase.LoadFromBuiltIn()</code> 同时提供 327 首曲目的定数和歌名，避免自己维护两份表。需要自定义数据时，仍可用 <code translate="no" v-pre>LoadFromFile</code> 或 <code translate="no" v-pre>ScoreHelper</code>。</p>
+<p><code translate="no" v-pre>SongDatabase.LoadFromBuiltIn()</code> 同时提供内置 327 首（默认会尝试远程更新，当前远程为 329 首）的定数和歌名，避免自己维护两份表。需要完全离线时传 <code translate="no" v-pre>isUpdateOnline: false</code>；需要自定义数据时，仍可用 <code translate="no" v-pre>LoadFromFile</code> 或 <code translate="no" v-pre>ScoreHelper</code>。</p>
 <h3 id="为什么-rks-和游戏里显示不一样">为什么 RKS 和游戏里显示不一样？</h3>
 <p><code translate="no" v-pre>Summary.Rks</code> 是游戏内显示值，可能滞后；应以 <code translate="no" v-pre>GetSortedListForRks</code> 计算值为准。</p>
 <h3 id="random-变体怎么算">Random 变体怎么算？</h3>

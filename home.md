@@ -19,7 +19,7 @@ PhiLibrary197 是一个 C# 实现的 Phigros 数据访问库，支持本地存�
 | 🔑 登录认证 | QRCode 扫码、回调 URL、手动组装凭证 | [登录认证](04-登录认证.md) |
 | 📊 数据模型 | 难度、成绩状态、账号与存档模型 | [数据模型](05-数据模型.md) |
 | 🧮 定数表与 RKS | 定数加载、成绩排序、B30/RKS | [定数表与 RKS](06-定数表与RKS.md) |
-| 🎵 曲目数据库 | 内置 327 首曲目、变体查询、曲目信息 | [SongDatabase](07-SongDatabase.md) |
+| 🎵 曲目数据库 | 内置 327 首 + GitHub Pages 自动更新、变体查询 | [SongDatabase](07-SongDatabase.md) |
 | ⚡ 序列化与 AOT | System.Text.Json 源生成、AOT 发布 | [序列化与 AOT](08-序列化与AOT.md) |
 | 💡 内置 Tips | 191 条简体中文随机 Tips | [数据模型](05-数据模型.md) |
 | 🧪 示例项目 | 可直接运行的完整示例 | [示例项目](11-示例项目.md) |

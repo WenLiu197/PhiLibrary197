@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/PhiLibrary197">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849789159127">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849791463991">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>SongDatabase 曲目数据库</title>
     <meta name="title" content="SongDatabase 曲目数据库">
-    <meta name="description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 327 首的简体中文数据，开箱即用。">
+    <meta name="description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 327 首的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://wenliu197.github.io/PhiLibrary197/07-songdatabase/">
@@ -23,7 +23,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://wenliu197.github.io/PhiLibrary197/07-songdatabase/">
     <meta property="og:title" content="SongDatabase 曲目数据库">
-    <meta property="og:description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 327 首的简体中文数据，开箱即用。">
+    <meta property="og:description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 327 首的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。">
     <meta property="og:site_name" content="PhiLibrary197">
     <meta property="og:locale" content="en_US">
 
@@ -31,19 +31,19 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://wenliu197.github.io/PhiLibrary197/07-songdatabase/">
     <meta name="twitter:title" content="SongDatabase 曲目数据库">
-    <meta name="twitter:description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 327 首的简体中文数据，开箱即用。">
+    <meta name="twitter:description" content="SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 327 首的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://wenliu197.github.io/PhiLibrary197/07-songdatabase.md">
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.849789159127" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849791463991" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849789159127" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../resources/js/prism.js?v=4.6.0.849789159127" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849791463991" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../resources/js/prism.js?v=4.6.0.849791463991" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -150,17 +150,35 @@
 
                 <!-- Page content  -->
 <h1 id="songdatabase-曲目数据库">SongDatabase 曲目数据库</h1>
-<p><code translate="no" v-pre>SongDatabase</code> 把 <code translate="no" v-pre>difficulty.tsv</code>（定数）和 <code translate="no" v-pre>info.tsv</code>（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 <strong>327 首</strong>的简体中文数据，开箱即用。</p>
+<p><code translate="no" v-pre>SongDatabase</code> 把 <code translate="no" v-pre>difficulty.tsv</code>（定数）和 <code translate="no" v-pre>info.tsv</code>（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 <strong>327 首</strong>的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。</p>
 <h2 id="加载">加载</h2>
-<h3 id="内置数据推荐">内置数据（推荐）</h3>
-<div id="内置数据推荐-code-1" class="codeblock-wrapper"><doc-codeblock>
+<h3 id="内置远程默认自动更新">内置/远程（默认自动更新）</h3>
+<div id="内置远程默认自动更新-code-1" class="codeblock-wrapper"><doc-codeblock>
 <pre translate="no" class="language-csharp"><code v-pre class="language-csharp">using PhiLibrary197.Songs;
 
+// 默认 isUpdateOnline: true
 SongDatabase db = SongDatabase.LoadFromBuiltIn();
-Console.WriteLine(db.Count);                       // 327
+
+// 当前远程数据通常比内置新，例如 329 首
+Console.WriteLine(db.Count);
+
+// 内置快照版本（不代表远程版本）
 Console.WriteLine(SongDatabase.BuiltInDataVersion); // 2026.10.24</code></pre>
 </doc-codeblock></div>
-<p>内置数据随程序集嵌入，不读写文件，适用于 AOT、单文件和只读环境。</p>
+<p><code translate="no" v-pre>LoadFromBuiltIn</code> 的规则：</p>
+<ul>
+<li>默认访问 <code translate="no" v-pre>https://wenliu197.github.io/PhiLibrary197/data/manifest.json</code>；</li>
+<li>下载并校验 <code translate="no" v-pre>info.tsv</code> / <code translate="no" v-pre>difficulty.tsv</code>；</li>
+<li>缓存到用户本地应用数据目录；</li>
+<li>10 分钟内不重复检查；</li>
+<li>网络失败、校验失败、缓存不可写时自动回退到内置 327 首快照。</li>
+</ul>
+<p>完全离线或需要确定性测试：</p>
+<div id="内置远程默认自动更新-code-2" class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-csharp"><code v-pre class="language-csharp">SongDatabase db = SongDatabase.LoadFromBuiltIn(isUpdateOnline: false);
+Console.WriteLine(db.Count); // 327</code></pre>
+</doc-codeblock></div>
+<p>内置数据随程序集嵌入，不读写文件，适用于 AOT、单文件和只读环境；远程更新只是可选的增强。</p>
 <h3 id="文件--内存--网络">文件 / 内存 / 网络</h3>
 <div id="文件--内存--网络-code-1" class="codeblock-wrapper"><doc-codeblock>
 <pre translate="no" class="language-csharp"><code v-pre class="language-csharp">using PhiLibrary197.Songs;

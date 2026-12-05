@@ -9,7 +9,7 @@
 - [登录认证](https://wenliu197.github.io/PhiLibrary197/04-%E7%99%BB%E5%BD%95%E8%AE%A4%E8%AF%81.md): Phigros 云存档使用 TapTap 账号体系（LeanCloud 后端）。完整链路：
 - [数据模型](https://wenliu197.github.io/PhiLibrary197/05-%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B.md): 本页按命名空间整理公开数据模型。完整成员说明以源码 XML 注释和 API 参考 为准。
 - [定数表与 RKS](https://wenliu197.github.io/PhiLibrary197/06-%E5%AE%9A%E6%95%B0%E8%A1%A8%E4%B8%8Erks.md): Phigros 每张谱面有一个社区标定的定数（Chart Constant）。计算 RKS 时使用 (歌曲完整 id, 难度) 作为键：
-- [SongDatabase 曲目数据库](https://wenliu197.github.io/PhiLibrary197/07-songdatabase.md): SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 327 首的简体中文数据，开箱即用。
+- [SongDatabase 曲目数据库](https://wenliu197.github.io/PhiLibrary197/07-songdatabase.md): SongDatabase 把 difficulty.tsv（定数）和 info.tsv（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 327 首的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。
 - [序列化与 AOT](https://wenliu197.github.io/PhiLibrary197/08-%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8Eaot.md): 库内所有 JSON 序列化都使用 System.Text.Json 源生成器，不依赖反射；内置曲目数据和 Tips 是嵌入资源，不依赖当前目录。因此 Native AOT、单文件、trimming 都可以直接使用。
 - [许可证与发布](https://wenliu197.github.io/PhiLibrary197/09-%E8%AE%B8%E5%8F%AF%E8%AF%81%E4%B8%8E%E5%8F%91%E5%B8%83.md): 文件
 - [更新记录](https://wenliu197.github.io/PhiLibrary197/12-%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95.md): 本页记录面向用户的版本变化。完整的包发布说明和更早的上游版本记录见 CHANGELOG.MD。
