@@ -216,7 +216,7 @@ IEnumerable<CompleteScore> GetCompleteScores(...);
 `SongDatabase`：
 
 ```csharp
-LoadFromBuiltIn();
+LoadFromBuiltIn(bool isUpdateOnline = true);
 LoadFromFile(string difficultyPath, string infoPath);
 LoadFromFile(TextReader difficulty, TextReader info);
 LoadFromFile(Stream difficulty, Stream info);

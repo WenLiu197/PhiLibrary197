@@ -4,21 +4,41 @@ icon: database
 order: 40
 ---
 
-`SongDatabase` 把 `difficulty.tsv`（定数）和 `info.tsv`（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内已经嵌入一份 **327 首**的简体中文数据，开箱即用。
+`SongDatabase` 把 `difficulty.tsv`（定数）和 `info.tsv`（歌名、曲师、画师、谱师）合并成统一的曲目数据库。库内嵌入一份 **327 首**的简体中文快照，同时默认会尝试从 GitHub Pages 获取最新数据。
 
 ## 加载
 
-### 内置数据（推荐）
+### 内置/远程（默认自动更新）
 
 ```csharp
 using PhiLibrary197.Songs;
 
+// 默认 isUpdateOnline: true
 SongDatabase db = SongDatabase.LoadFromBuiltIn();
-Console.WriteLine(db.Count);                       // 327
+
+// 当前远程数据通常比内置新，例如 329 首
+Console.WriteLine(db.Count);
+
+// 内置快照版本（不代表远程版本）
 Console.WriteLine(SongDatabase.BuiltInDataVersion); // 2026.10.24
 ```
 
-内置数据随程序集嵌入，不读写文件，适用于 AOT、单文件和只读环境。
+`LoadFromBuiltIn` 的规则：
+
+- 默认访问 `https://wenliu197.github.io/PhiLibrary197/data/manifest.json`；
+- 下载并校验 `info.tsv` / `difficulty.tsv`；
+- 缓存到用户本地应用数据目录；
+- 10 分钟内不重复检查；
+- 网络失败、校验失败、缓存不可写时自动回退到内置 327 首快照。
+
+完全离线或需要确定性测试：
+
+```csharp
+SongDatabase db = SongDatabase.LoadFromBuiltIn(isUpdateOnline: false);
+Console.WriteLine(db.Count); // 327
+```
+
+内置数据随程序集嵌入，不读写文件，适用于 AOT、单文件和只读环境；远程更新只是可选的增强。
 
 ### 文件 / 内存 / 网络
 

@@ -162,7 +162,7 @@ round-trip: 1000000, 100, Phi
 
 ### 嵌入资源
 
-`SongDatabase.LoadFromBuiltIn()` 和 `TipProvider.GetTip()` 读取程序集资源，不依赖 `AppContext.BaseDirectory` 或当前工作目录；发布时不要把资源误裁剪掉。库的 `.csproj` 已设置 `EmbeddedResource`，正常引用 NuGet 不需要额外配置。
+`SongDatabase.LoadFromBuiltIn(isUpdateOnline: false)` 和 `TipProvider.GetTip()` 读取程序集资源，不依赖 `AppContext.BaseDirectory` 或当前工作目录；发布时不要把资源误裁剪掉。默认的 `isUpdateOnline: true` 只是可选的远程数据增强，网络失败会回退到嵌入资源。库的 `.csproj` 已设置 `EmbeddedResource`，正常引用 NuGet 不需要额外配置。
 
 ## 相关文档
 
